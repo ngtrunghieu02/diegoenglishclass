@@ -1,0 +1,8 @@
+/dist/
+/.openai/hosting.json
+.env
+.env.*
+__pycache__/
+*.xlsx
+*.xls
+nxhs-latest.json
